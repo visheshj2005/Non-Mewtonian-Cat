@@ -1,0 +1,26 @@
+{
+  "name": "temporal-cat-game",
+  "version": "1.0.0",
+  "description": "⏰ TEMPORAL CAT - The Changing of Time ⏰ - A puzzle game with time manipulation mechanics",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "echo 'Static site ready for deployment'"
+  },
+  "keywords": [
+    "game",
+    "puzzle",
+    "time-manipulation",
+    "javascript",
+    "html5",
+    "canvas"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/temporal-cat-game.git"
+  },
+  "homepage": "https://temporal-cat-game.vercel.app"
+}
